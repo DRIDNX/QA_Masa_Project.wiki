@@ -19,5 +19,5 @@ The decomposition of the list of functions is presented in a mind map: [Mind map
 * GUI
 * Сompatibility
 ## Test Case Examples: [Test Cases](https://github.com/DRIDNX/QA_Masa_Project/wiki/Test-Case-Examples)
-## Test Checklist Examples: [Test Checklist](https://github.com/DRIDNX/QA_Masa_Project/wiki/Test-Checklist)
+## Test Checklist Examples: [Checklist](https://github.com/DRIDNX/QA_Masa_Project/wiki/Test-Checklist)
 ## Defects Examples: [Bugs In Jira](https://github.com/DRIDNX/QA_Masa_Project/wiki/Bugs-In-Jira)
