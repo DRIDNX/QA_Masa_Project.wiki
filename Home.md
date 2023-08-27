@@ -16,7 +16,7 @@ The decomposition of the list of functions is presented in a mind map: [Mind map
 * Personal offers</p>
 ## Determining the required types of testing:
 * Functional testing
-* Security
+* GUI
 * Сompatibility
 ## Test Case Examples:
 ## Test Checklist Examples:
