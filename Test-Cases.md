@@ -1,4 +1,4 @@
-# Test Case Examples
+# Test Cases
 ## https://idemo.bspb.ru/welcome
 ### log:demo
 ### password:demo
