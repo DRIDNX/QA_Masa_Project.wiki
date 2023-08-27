@@ -19,12 +19,18 @@
 ![unnamed (8)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/4637070c-0428-46de-9d3c-0fab859ed074)
 ## Executed test-case [Header - Messages]
 ![unnamed (11)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/aa7b4b6d-05d8-41e5-810a-8c9042d58421)
-![unnamed (9)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/ac084b97-975a-453f-9f60-c68d55959494)
-
+## Executed test-case [Header - Settings]
 ![unnamed (12)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/2b55c918-152e-44d1-8859-6d9be2464346)
+## Executed test-case [Header - Contact Bank]
 ![unnamed (13)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/04498c0a-bf6e-4e0c-bdb4-d10196edc874)
 ![unnamed (14)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/db8a58d1-ae55-406d-bc18-1f4a217afebb)
+## Executed test-case [Header - Travel]
 ![unnamed (15)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/77765dbe-77e8-47a5-982a-508f60a20b6e)
+## Executed test-case [Header - Yarko]
 ![unnamed (16)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/2038553a-8325-4735-98f5-96b619b764dc)
+## Executed test-case [Header - Personal Offers]
 ![unnamed (17)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/bfe4eaaa-79fc-434f-8a71-a708aa011511)
+## Executed test-case [Navigation Bar - Accounts]
 ![unnamed (18)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/e477830e-7066-4105-a76d-9c19b08084d9)
+## Executed test-case [Navigation Bar - Payments]
+![unnamed (9)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/ac084b97-975a-453f-9f60-c68d55959494)
