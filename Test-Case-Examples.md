@@ -15,10 +15,12 @@
 ![unnamed (4)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/0d017c94-ab4b-4f64-b381-db3b8c341d81)
 ![unnamed (7)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/3027b9af-8a58-4de5-8929-b93cda76a9b0)
 ## Executed test-case [Header - Invite friends]
-![unnamed (8)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/4637070c-0428-46de-9d3c-0fab859ed074)
 ![unnamed (10)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/10366145-fa19-4031-a644-2dd443d982b5)
-![unnamed (9)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/ac084b97-975a-453f-9f60-c68d55959494)
+![unnamed (8)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/4637070c-0428-46de-9d3c-0fab859ed074)
+## Executed test-case [Header - Messages]
 ![unnamed (11)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/aa7b4b6d-05d8-41e5-810a-8c9042d58421)
+![unnamed (9)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/ac084b97-975a-453f-9f60-c68d55959494)
+
 ![unnamed (12)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/2b55c918-152e-44d1-8859-6d9be2464346)
 ![unnamed (13)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/04498c0a-bf6e-4e0c-bdb4-d10196edc874)
 ![unnamed (14)](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/db8a58d1-ae55-406d-bc18-1f4a217afebb)
