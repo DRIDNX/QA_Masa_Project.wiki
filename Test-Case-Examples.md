@@ -1,6 +1,5 @@
 # [https://idemo.bspb.ru/welcome](https://idemo.bspb.ru/welcome)
 
-***
 ## log:demo
 ## password:demo
 ## sms-code:0000
