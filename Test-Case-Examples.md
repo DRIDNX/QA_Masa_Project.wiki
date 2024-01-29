@@ -1,3 +1,10 @@
+# [https://idemo.bspb.ru/welcome](https://idemo.bspb.ru/welcome)
+
+***
+## log:demo
+## password:demo
+## sms-code:0000
+
 ![testcases](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/4d99fb32-1ffe-48b0-9b74-986d6cf01daf)
 
 ![1](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/4c46819d-8ca0-46ec-8a6f-0e7277a2f3a6)
