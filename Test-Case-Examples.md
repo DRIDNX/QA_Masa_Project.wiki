@@ -14,4 +14,8 @@
 ![91](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/effb8ff9-1824-4cda-9136-898c5194bee0)
 ![10](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/5c2df3ca-bd83-4229-a073-45d98790ca04)
 
+![e0](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/5b246dfe-02f2-40ac-8808-30f9120d5e70)
+![e](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/b69f756c-5574-4603-accf-431d826fbf46)
+![e2](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/246710c2-5f73-4c7b-b6bd-54c7fb17cc0b)
+![e3](https://github.com/DRIDNX/QA_Masa_Project/assets/121119799/ebe77a0c-6a2b-427f-91d2-2310391a4653)
 
